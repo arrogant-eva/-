@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>匠心赣造 — 江西非遗手工技艺</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+<!-- ===== M1 导航栏 ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="../index.html">
+      赣韵<span class="brand-accent">风华</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" data-page="home" href="../index.html">首页</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-page="food" href="food.html">赣味人间</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" data-page="craft" href="craft.html">匠心赣造</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-page="perform" href="perform.html">赣风舞韵</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== 页面标题区 ===== -->
+<section class="page-hero">
+  <h1>匠心赣造</h1>
+  <div class="hero-divider"></div>
+  <p>景德镇的千年窑火、铅山连四纸的纸寿千年、贵溪錾铜的千锤百炼<br>江西手工技艺，用指尖的温度守护着中华文明的匠心密码</p>
+</section>
+
+<!-- ===== M5.1 重点展示区（6项） ===== -->
+<section class="section-padding">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>精湛技艺赏析</h2>
+      <div class="divider"></div>
+      <p>六项顶级赣鄱技艺，感受匠人精神的极致之美</p>
+    </div>
+    <div class="row g-4" id="featuredContainer">
+      <!-- 由 JS 渲染 -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== 视频展示区：瑞昌剪纸 ===== -->
+<section class="section-padding">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>瑞昌剪纸 · 纸上生花</h2>
+      <div class="divider"></div>
+      <p>一把剪，一页纸，不描稿，不打样——剪出来的诗</p>
+    </div>
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-7">
+        <div class="video-wrapper reveal">
+          <video controls preload="metadata">
+            <source src="../video/瑞昌剪纸.mp4" type="video/mp4">
+            您的浏览器不支持视频播放
+          </video>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="poem-text reveal">
+          <p>纸上生花，是瑞昌人沉默的抒情。</p>
+          <p>一把剪，一页纸，不描稿，不打样。刀锋游走处，线条如溪流蜿蜒，镂空处漏下月光与传说。花鸟在指间苏醒，人物从传说中走来——不追求逼真，只钟情于神韵，那份拙朴里的天真，比写实更接近灵魂。</p>
+          <p>瑞昌剪纸，是剪出来的诗。每一道折痕都是时光的褶皱，每一个缺口都是风的入口。它贴在窗前，日子便有了影子的舞蹈；它藏在箱底，记忆便不会褪色。</p>
+          <p class="poem-ending">千年纸韵，剪作无声的诗行。愿你在此，遇见手心的温度，和那份早已失传的慢。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== M5.2 简要展示区（5项） ===== -->
+<section class="section-padding" style="background: var(--white);">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>更多匠心技艺</h2>
+      <div class="divider"></div>
+      <p>更多赣地绝艺，延续千年的手工传奇</p>
+    </div>
+    <div class="row g-4" id="compactContainer">
+      <!-- 由 JS 渲染 -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== M7.F4 留言表单 ===== -->
+<section class="section-padding">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="form-section reveal">
+          <h3>留言分享</h3>
+          <p class="text-muted mb-4">您对江西非遗有什么印象或故事？欢迎留言分享。</p>
+          <form id="feedbackForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label">姓名</label>
+                <input type="text" class="form-control" id="name" placeholder="请输入您的姓名" required>
+                <div class="invalid-feedback">请输入姓名</div>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">邮箱</label>
+                <input type="email" class="form-control" id="email" placeholder="请输入邮箱地址" required>
+                <div class="invalid-feedback">请输入有效邮箱</div>
+              </div>
+              <div class="col-12">
+                <label for="category" class="form-label">感兴趣类别</label>
+                <select class="form-select" id="category" required>
+                  <option value="">请选择...</option>
+                  <option value="food">赣味人间 — 美食非遗</option>
+                  <option value="craft">匠心赣造 — 手工技艺</option>
+                  <option value="perform">赣风舞韵 — 表演艺术</option>
+                  <option value="all">全部感兴趣</option>
+                </select>
+                <div class="invalid-feedback">请选择类别</div>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">留言内容</label>
+                <textarea class="form-control" id="message" rows="4" placeholder="写下您与江西非遗的故事..." required></textarea>
+                <div class="invalid-feedback">请输入留言内容</div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary">提交留言</button>
+              </div>
+              <div class="col-12">
+                <div id="formSuccess" class="alert alert-success d-none"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== M1 页脚 ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h5>赣韵风华</h5>
+        <p>江西非物质文化遗产数字专题网页<br>传承赣鄱文脉，守护匠心之美</p>
+      </div>
+      <div class="col-md-3">
+        <h5>浏览</h5>
+        <ul class="list-unstyled">
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="food.html">赣味人间</a></li>
+          <li><a href="craft.html">匠心赣造</a></li>
+          <li><a href="perform.html">赣风舞韵</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h5>资料来源</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">江西省非物质文化遗产网</a></li>
+          <li><a href="#">中国非物质文化遗产网</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="row">
+      <div class="col-md-6">
+        <p class="mb-0 small">© 2026 赣韵风华 · 江西非遗数字专题</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <p class="mb-0 small">本专题为文化展示用途，资料来源于公开的非遗名录</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== M7.F7 返回顶部 ===== -->
+<button id="backToTop" class="back-to-top" aria-label="返回顶部">↑</button>
+
+<!-- ===== M7.F8 背景音乐 ===== -->
+<audio id="bgMusic" src="../audio/bg.mp3" loop autoplay preload="auto"></audio>
+<button id="musicToggle" class="music-toggle waiting" aria-label="背景音乐控制">🎵</button>
+
+<!-- ===== 非遗聊天助手 ===== -->
+<button id="chatToggle" class="chat-toggle" aria-label="打开聊天助手">
+  💬
+  <span class="chat-badge">聊</span>
+</button>
+
+<div id="chatPanel" class="chat-panel">
+  <div class="chat-header">
+    <div class="chat-header-info">
+      <div class="chat-avatar">🏮</div>
+      <div class="chat-header-text">
+        <h5>赣小遗</h5>
+        <span>江西非遗文化助手</span>
+      </div>
+    </div>
+    <button id="chatClose" class="chat-close" aria-label="关闭聊天">✕</button>
+  </div>
+  <div id="quickQuestions" class="chat-quick-questions"></div>
+  <div id="chatMessages" class="chat-messages">
+    <div class="chat-msg chat-msg-assistant">
+      你好呀！我是赣小遗 🏮 江西非遗文化向导。想知道江西有哪些好吃的、好玩的非遗吗？随便问！
+    </div>
+  </div>
+  <div class="chat-input-area">
+    <textarea id="chatInput" rows="1" placeholder="输入你想了解的非遗..." aria-label="聊天输入"></textarea>
+    <button id="chatSend" class="chat-send-btn" aria-label="发送消息">➤</button>
+  </div>
+</div>
+
+<!-- ===== JS ===== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/config.js"></script>
+<script src="../js/chat.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/form.js"></script>
+</body>
+</html>

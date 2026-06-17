@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>赣韵风华 — 江西非物质文化遗产数字专题</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ===== M1 导航栏 ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      赣韵<span class="brand-accent">风华</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" data-page="home" href="index.html">首页</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-page="food" href="html/food.html">赣味人间</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-page="craft" href="html/craft.html">匠心赣造</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-page="perform" href="html/perform.html">赣风舞韵</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== M2 全屏轮播 ===== -->
+<section class="carousel-container">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/轮播图/banner-01.jpg" alt="江西非遗">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-none d-md-block">
+          <h1>赣韵风华</h1>
+          <p>江西非物质文化遗产数字专题 — 探寻赣鄱大地的千年文化瑰宝</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/轮播图/banner-02.jpg" alt="景德镇瓷器">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-none d-md-block">
+          <h1>匠心赣造</h1>
+          <p>景德镇制瓷 · 铅山造纸 · 贵溪錾铜 — 指尖上的千年技艺</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/轮播图/banner-03.jpg" alt="江西美食">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-none d-md-block">
+          <h1>赣味人间</h1>
+          <p>瓦罐汤 · 莲花血鸭 · 客家擂茶 — 舌尖上的非遗盛宴</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/轮播图/banner-04.jpg" alt="弋阳腔">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-none d-md-block">
+          <h1>赣风舞韵</h1>
+          <p>弋阳腔 · 南丰跳傩 · 兴国山歌 — 唱响六百年的赣鄱之音</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/轮播图/banner-05.jpg" alt="江西非遗">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-none d-md-block">
+          <h1>传承 · 创新 · 共享</h1>
+          <p>88项国家级 · 560项省级 — 让非遗走进现代生活</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<!-- ===== M3.1+M3.2 非遗概览 + 数据统计 ===== -->
+<section class="section-padding">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>江西非物质文化遗产</h2>
+      <div class="divider"></div>
+      <p>江西，这片"物华天宝、人杰地灵"的赣鄱大地，孕育了丰富多彩的非物质文化遗产。从景德镇的千年窑火到弋阳腔的绕梁余音，从客家擂茶的古朴醇香到南丰跳傩的神秘庄严，这些活态的文化基因，构成了赣文化最深邃的精神底色。</p>
+    </div>
+
+    <!-- 数据统计 -->
+    <div class="row g-4 mb-4">
+      <div class="col-6 col-md-3 reveal">
+        <div class="stat-card">
+          <div class="stat-number">88</div>
+          <div class="stat-label">国家级非遗项目</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 reveal">
+        <div class="stat-card">
+          <div class="stat-number">560</div>
+          <div class="stat-label">省级非遗项目</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 reveal">
+        <div class="stat-card">
+          <div class="stat-number">1</div>
+          <div class="stat-label">联合国教科文组织非遗</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 reveal">
+        <div class="stat-card">
+          <div class="stat-number">1000+</div>
+          <div class="stat-label">市县级非遗项目</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 视频展示区（含歌词） ===== -->
+<section class="section-padding video-lyrics-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>视频欣赏</h2>
+      <div class="divider"></div>
+      <p>周深《非遗里的中国》— 用歌声唱响千年非遗之美</p>
+    </div>
+    <div class="row align-items-center">
+      <div class="col-lg-3 d-none d-lg-block">
+        <div class="lyrics-block lyrics-left">
+          <div class="lyric-line" style="--i:0">舞一段青山绿水动静相宜 妩媚惹人醉</div>
+          <div class="lyric-line" style="--i:1">奏一曲春花秋月日新月异 执着炼精粹</div>
+          <div class="lyric-line" style="--i:2">走一条龙头凤尾代代相系 匠心藏千岁</div>
+          <div class="lyric-line" style="--i:3">画一幅走南闯北茶香四溢 笔墨纸砚陪</div>
+          <div class="lyric-line" style="--i:4">春有青 情有心 人间四季有余味</div>
+          <div class="lyric-line" style="--i:5">物有形 意所居 技艺道中有乾坤</div>
+          <div class="lyric-line" style="--i:6">古存今 朝存夕 时光流转更殷殷</div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="video-wrapper reveal">
+          <video controls preload="metadata">
+            <source src="video/首页（周深《非遗里的中国》）.mp4" type="video/mp4">
+            您的浏览器不支持视频播放，请更换现代浏览器观看。
+          </video>
+        </div>
+      </div>
+      <div class="col-lg-3 d-none d-lg-block">
+        <div class="lyrics-block lyrics-right">
+          <div class="lyric-line" style="--i:0">舞一段敦煌漠北春江水暖 天涯云飞</div>
+          <div class="lyric-line" style="--i:1">奏一曲魏晋风韵广陵清晖 精雕细琢美</div>
+          <div class="lyric-line" style="--i:2">走一条川江赤水锦衣华服 择一生无悔</div>
+          <div class="lyric-line" style="--i:3">画一笔描金点翠玉石香杯 留得历史的美</div>
+          <div class="lyric-line" style="--i:4">春有青 情有心 人间四季有余味</div>
+          <div class="lyric-line" style="--i:5">物有形 意所居 技艺道中有乾坤</div>
+          <div class="lyric-line" style="--i:6">口相传 心不移 东方美学有知音</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== M3.3 三大类入口卡片 ===== -->
+<section class="section-padding" style="background: var(--white);">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>探索非遗世界</h2>
+      <div class="divider"></div>
+      <p>三大类别，三种视角，带你走进江西非遗的无限精彩</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 reveal">
+        <a href="html/food.html" class="category-card d-block">
+          <div class="card-img-wrapper">
+            <img src="images/美食非遗/赣南客家擂茶1.png" alt="赣味人间" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h4>赣味人间</h4>
+            <p>江西非遗美食专题 — 瓦罐汤、莲花血鸭、客家擂茶等 11 项舌尖上的非遗</p>
+            <span class="btn btn-outline-primary">探索美食 →</span>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal">
+        <a href="html/craft.html" class="category-card d-block">
+          <div class="card-img-wrapper">
+            <img src="images/技艺非遗/Pictures/景德镇陶瓷.png" alt="匠心赣造" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h4>匠心赣造</h4>
+            <p>江西传统手工技艺专题 — 景德镇制瓷、铅山造纸、贵溪錾铜等 11 项绝艺</p>
+            <span class="btn btn-outline-primary">探索技艺 →</span>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal">
+        <a href="html/perform.html" class="category-card d-block">
+          <div class="card-img-wrapper">
+            <img src="images/表演非遗/弋阳腔.png" alt="赣风舞韵" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h4>赣风舞韵</h4>
+            <p>江西表演艺术专题 — 弋阳腔、南丰跳傩、兴国山歌等 11 项舞台经典</p>
+            <span class="btn btn-outline-primary">探索表演 →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== M3.4 精选推荐 ===== -->
+<section class="section-padding">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>精选推荐</h2>
+      <div class="divider"></div>
+      <p>从联合国非遗到国家级非遗，三颗最璀璨的赣文化明珠</p>
+    </div>
+    <div class="row g-4" id="recommendedContainer">
+      <!-- 由 JS 渲染 -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== M7.F4 留言表单 ===== -->
+<section class="section-padding" style="background: var(--white);">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="form-section reveal">
+          <h3>留言分享</h3>
+          <p class="text-muted mb-4">您对江西非遗有什么印象或故事？欢迎留言分享。</p>
+          <form id="feedbackForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label">姓名</label>
+                <input type="text" class="form-control" id="name" placeholder="请输入您的姓名" required>
+                <div class="invalid-feedback">请输入姓名</div>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">邮箱</label>
+                <input type="email" class="form-control" id="email" placeholder="请输入邮箱地址" required>
+                <div class="invalid-feedback">请输入有效邮箱</div>
+              </div>
+              <div class="col-12">
+                <label for="category" class="form-label">感兴趣类别</label>
+                <select class="form-select" id="category" required>
+                  <option value="">请选择...</option>
+                  <option value="food">赣味人间 — 美食非遗</option>
+                  <option value="craft">匠心赣造 — 手工技艺</option>
+                  <option value="perform">赣风舞韵 — 表演艺术</option>
+                  <option value="all">全部感兴趣</option>
+                </select>
+                <div class="invalid-feedback">请选择类别</div>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">留言内容</label>
+                <textarea class="form-control" id="message" rows="4" placeholder="写下您与江西非遗的故事..." required></textarea>
+                <div class="invalid-feedback">请输入留言内容</div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary">提交留言</button>
+              </div>
+              <div class="col-12">
+                <div id="formSuccess" class="alert alert-success d-none"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== M1 页脚 ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h5>赣韵风华</h5>
+        <p>江西非物质文化遗产数字专题网页<br>传承赣鄱文脉，守护匠心之美</p>
+      </div>
+      <div class="col-md-3">
+        <h5>浏览</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="html/food.html">赣味人间</a></li>
+          <li><a href="html/craft.html">匠心赣造</a></li>
+          <li><a href="html/perform.html">赣风舞韵</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h5>资料来源</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">江西省非物质文化遗产网</a></li>
+          <li><a href="#">中国非物质文化遗产网</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="row">
+      <div class="col-md-6">
+        <p class="mb-0 small">© 2026 赣韵风华 · 江西非遗数字专题</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <p class="mb-0 small">本专题为文化展示用途，资料来源于公开的非遗名录</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== M7.F7 返回顶部 ===== -->
+<button id="backToTop" class="back-to-top" aria-label="返回顶部">↑</button>
+
+<!-- ===== M7.F8 背景音乐 ===== -->
+<audio id="bgMusic" src="audio/bg.mp3" loop autoplay preload="auto"></audio>
+<button id="musicToggle" class="music-toggle waiting" aria-label="背景音乐控制">🎵</button>
+
+<!-- ===== 非遗聊天助手 ===== -->
+<button id="chatToggle" class="chat-toggle" aria-label="打开聊天助手">
+  💬
+  <span class="chat-badge">聊</span>
+</button>
+
+<div id="chatPanel" class="chat-panel">
+  <!-- 头部 -->
+  <div class="chat-header">
+    <div class="chat-header-info">
+      <div class="chat-avatar">🏮</div>
+      <div class="chat-header-text">
+        <h5>赣小遗</h5>
+        <span>江西非遗文化助手</span>
+      </div>
+    </div>
+    <button id="chatClose" class="chat-close" aria-label="关闭聊天">✕</button>
+  </div>
+
+  <!-- 快捷提问 -->
+  <div id="quickQuestions" class="chat-quick-questions">
+    <!-- 由 JS 渲染 -->
+  </div>
+
+  <!-- 消息区 -->
+  <div id="chatMessages" class="chat-messages">
+    <div class="chat-msg chat-msg-assistant">
+      你好呀！我是赣小遗 🏮 江西非遗文化向导。想知道江西有哪些好吃的、好玩的非遗吗？随便问！
+    </div>
+  </div>
+
+  <!-- 输入区 -->
+  <div class="chat-input-area">
+    <textarea id="chatInput" rows="1" placeholder="输入你想了解的非遗..." aria-label="聊天输入"></textarea>
+    <button id="chatSend" class="chat-send-btn" aria-label="发送消息">➤</button>
+  </div>
+</div>
+
+<!-- ===== JS ===== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/main.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# 开发辅助文件（与网站源码无关）
+prompts/
+
+# 媒体资源（空目录，后续可能放大型文件）
+audio/
+video/
+
+# 编辑器 / OS 自动生成
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# Claude Code 本地配置
+.claude/

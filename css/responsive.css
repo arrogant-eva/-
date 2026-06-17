@@ -1,0 +1,128 @@
+/* ===== 响应式适配 ===== */
+
+/* 手机 <768px */
+@media (max-width: 767.98px) {
+  .carousel-item {
+    height: 60vh;
+    min-height: 300px;
+  }
+
+  .carousel-caption h1 {
+    font-size: 1.8rem;
+  }
+
+  .carousel-caption p {
+    font-size: 0.95rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .page-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .page-hero {
+    padding: 3rem 0 2rem;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .heritage-card .card-image {
+    min-height: 220px;
+  }
+
+  .heritage-card .card-text {
+    padding: 1.2rem;
+  }
+
+  .heritage-card .card-text h3 {
+    font-size: 1.2rem;
+  }
+
+  .compact-card .card-image {
+    height: 180px;
+  }
+
+  .category-card .card-img-wrapper {
+    height: 180px;
+  }
+
+  .featured-card .card-img-wrapper {
+    height: 200px;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .footer .text-md-end {
+    text-align: center !important;
+    margin-top: 1rem;
+  }
+
+  .form-section {
+    padding: 1.5rem;
+  }
+
+  .section-padding {
+    padding: 2.5rem 0;
+  }
+
+  .music-toggle {
+    bottom: 15px;
+    left: 15px;
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .back-to-top {
+    bottom: 15px;
+    right: 15px;
+    width: 40px;
+    height: 40px;
+    font-size: 1.1rem;
+  }
+}
+
+/* 平板 768-991px */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .carousel-item {
+    height: 70vh;
+  }
+
+  .carousel-caption h1 {
+    font-size: 2.2rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.7rem;
+  }
+
+  .heritage-card .card-image {
+    min-height: 260px;
+  }
+
+  .featured-card .card-img-wrapper {
+    height: 220px;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+}
+
+/* 桌面 >=992px */
+@media (min-width: 992px) {
+  .carousel-item {
+    height: calc(100vh - var(--nav-height));
+  }
+}
